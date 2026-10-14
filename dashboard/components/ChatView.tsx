@@ -23,6 +23,7 @@ const TOOL_LABEL: Record<string, string> = {
   WebFetch: 'فتح صفحة',
   Task: 'وكيل مساعد',
   Agent: 'وكيل مساعد',
+  ToolSearch: 'تحميل أداة',
   mcp__studio__list_lessons: 'حالة الفيديوهات',
   mcp__studio__lesson_status: 'حالة فيديو',
   mcp__studio__capture: 'لقط من المتجر',
@@ -36,8 +37,23 @@ const TOOL_LABEL: Record<string, string> = {
 }
 const label = (n: string) => TOOL_LABEL[n] ?? n.replace(/^mcp__\w+__/, '')
 
-/** **عريض** و`كود` بس — الردود قصيرة ومش محتاجة مكتبة markdown */
+/** **عريض** و`كود` وبلوكات ``` — الردود قصيرة ومش محتاجة مكتبة markdown */
 function Rich({ text }: { text: string }) {
+  const blocks = text.split(/```[\w-]*\n?([\s\S]*?)```/g)
+  if (blocks.length > 1)
+    return (
+      <>
+        {blocks.map((b, i) =>
+          i % 2 ? (
+            <pre key={i} dir="ltr" style={{ background: 'var(--brand-900)', color: '#e6f2f1', borderRadius: 10, padding: '10px 14px', overflow: 'auto', fontSize: 13, margin: '6px 0', textAlign: 'left' }}>
+              {b.replace(/\n$/, '')}
+            </pre>
+          ) : (
+            <Rich key={i} text={b} />
+          ),
+        )}
+      </>
+    )
   const parts = text.split(/(\*\*[^*]+\*\*|`[^`]+`)/g)
   return (
     <>

@@ -2,12 +2,14 @@ import Link from 'next/link'
 import { UiChat } from '@/components/icons'
 import { NewChat } from '@/components/NewChat'
 import { isRunning, listChats } from '@/lib/agent'
-import { keysStatus } from '@/lib/config'
+import { currentUser } from '@/lib/auth'
+import { agentBlocker } from '@/lib/config'
 
 export default async function Agent({ searchParams }: { searchParams: Promise<{ prompt?: string }> }) {
   const { prompt } = await searchParams
   const chats = listChats()
-  const ready = keysStatus().anthropic
+  const user = await currentUser()
+  const blocker = user ? agentBlocker(user.id) : 'سجّل دخول'
   return (
     <>
       <div>
@@ -16,15 +18,15 @@ export default async function Agent({ searchParams }: { searchParams: Promise<{ 
           اطلب فيديو أو تعديل بالكلام — الوكيل بيكتب السكريبت ويبني المشاهد ويصدّر ويراجع.
         </p>
       </div>
-      {!ready && (
+      {blocker && (
         <div className="error-box">
-          الوكيل محتاج مفتاح Anthropic API —{' '}
+          {blocker}{' '}
           <Link href="/settings" style={{ fontWeight: 800 }}>
             حطّه من الإعدادات
           </Link>
         </div>
       )}
-      <NewChat prompt={prompt} disabled={!ready} />
+      <NewChat prompt={prompt} disabled={!!blocker} />
       {chats.length > 0 && (
         <section className="card">
           {chats.map((c, i) => (

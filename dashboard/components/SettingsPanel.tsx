@@ -4,6 +4,9 @@ import { useState } from 'react'
 import type { PublicUser } from '@/lib/auth'
 
 interface Keys {
+  authMode: 'api' | 'subscription'
+  ownerId?: string
+  claudeLogin: boolean
   anthropic: boolean
   anthropicSource: string | null
   elevenlabs: boolean
@@ -62,30 +65,65 @@ export function SettingsPanel(props: {
 
       <section className="card card-pad">
         <h2 style={{ margin: '0 0 6px', fontSize: 17, fontWeight: 900 }}>الجاهزية</h2>
-        <Row ok={keys.anthropic} label="مفتاح Anthropic" hint={keys.anthropicSource ? `من ${keys.anthropicSource}` : 'للوكيل'} />
+        <Row ok={keys.claudeLogin} label="دخول Claude Code" hint="اشتراك Claude على الجهاز ده" />
+        <Row ok={keys.anthropic} label="مفتاح Anthropic API" hint={keys.anthropicSource ? `من ${keys.anthropicSource}` : 'اختياري — للفريق'} />
         <Row ok={keys.elevenlabs} label="مفتاح ElevenLabs" hint="للصوت — في .env الاستوديو" />
         <Row ok={keys.qumraLogin} label="دخول لوحة قُمرة" hint="للّقط — pnpm login" />
         <Row ok={keys.whisper} label="Whisper" hint="لفحص النطق" />
         {admin && (
-          <form
-            style={{ display: 'flex', gap: 8, marginTop: 14 }}
-            onSubmit={(e) => {
-              e.preventDefault()
-              const input = e.currentTarget.elements.namedItem('key') as HTMLInputElement
-              run(async () => {
-                const r = (await call('/api/settings', 'PATCH', { anthropicKey: input.value })) as { keys: Keys }
-                setKeys(r.keys)
-                input.value = ''
-              }, 'اتحفظ المفتاح')
-            }}
-          >
-            <input className="input" name="key" type="password" placeholder="sk-ant-…" dir="ltr" autoComplete="off" required />
-            <button className="btn primary">حفظ</button>
-          </form>
+          <div style={{ marginTop: 16, display: 'flex', flexDirection: 'column', gap: 10 }}>
+            <b style={{ fontSize: 14 }}>الوكيل بيشتغل بإيه؟</b>
+            {(
+              [
+                ['subscription', 'اشتراك Claude Code على الجهاز ده', 'من غير مفتاح. الاشتراك شخصي — الوكيل هيشتغل لك انت بس.'],
+                ['api', 'مفتاح Anthropic API', 'للفريق كله. بيتحاسب بالاستخدام من console.anthropic.com.'],
+              ] as const
+            ).map(([mode, title, hint]) => (
+              <label key={mode} style={{ display: 'flex', gap: 10, alignItems: 'flex-start', cursor: 'pointer', border: `1px solid ${keys.authMode === mode ? 'var(--brand)' : 'var(--line)'}`, background: keys.authMode === mode ? 'var(--tint)' : 'transparent', borderRadius: 10, padding: '10px 12px' }}>
+                <input
+                  type="radio"
+                  name="authMode"
+                  checked={keys.authMode === mode}
+                  onChange={() =>
+                    run(async () => {
+                      const r = (await call('/api/settings', 'PATCH', { authMode: mode })) as { keys: Keys }
+                      setKeys(r.keys)
+                    }, mode === 'subscription' ? 'الوكيل بقى شغّال باشتراكك — ليك انت بس' : 'الوكيل بقى شغّال بمفتاح API')
+                  }
+                  style={{ marginTop: 4 }}
+                />
+                <span>
+                  <b style={{ fontSize: 14 }}>{title}</b>
+                  <span className="muted" style={{ display: 'block', fontSize: 12, marginTop: 2 }}>
+                    {hint}
+                  </span>
+                </span>
+              </label>
+            ))}
+            {keys.authMode === 'subscription' && keys.ownerId && keys.ownerId !== props.me.id && (
+              <span className="muted" style={{ fontSize: 12 }}>
+                متربوط باشتراك مدير تاني — اختاره تاني عشان يتربط بيك.
+              </span>
+            )}
+            {keys.authMode === 'api' && (
+              <form
+                style={{ display: 'flex', gap: 8 }}
+                onSubmit={(e) => {
+                  e.preventDefault()
+                  const input = e.currentTarget.elements.namedItem('key') as HTMLInputElement
+                  run(async () => {
+                    const r = (await call('/api/settings', 'PATCH', { anthropicKey: input.value })) as { keys: Keys }
+                    setKeys(r.keys)
+                    input.value = ''
+                  }, 'اتحفظ المفتاح')
+                }}
+              >
+                <input className="input" name="key" type="password" placeholder="sk-ant-…" dir="ltr" autoComplete="off" required />
+                <button className="btn primary">حفظ</button>
+              </form>
+            )}
+          </div>
         )}
-        <p className="muted" style={{ fontSize: 12, margin: '10px 0 0', lineHeight: 1.7 }}>
-          الوكيل بيشتغل بمفتاح API من console.anthropic.com — مش اشتراك Claude. المفتاح بيتحفظ على الجهاز بس (dashboard/data).
-        </p>
       </section>
 
       <section className="card card-pad">

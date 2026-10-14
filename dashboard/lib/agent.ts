@@ -3,7 +3,7 @@ import { randomUUID } from 'node:crypto'
 import { appendFileSync, existsSync, mkdirSync, readFileSync } from 'node:fs'
 import { resolve } from 'node:path'
 import { query, type CanUseTool } from '@anthropic-ai/claude-agent-sdk'
-import { anthropicKey, dataPath, getSettings, readJson, STUDIO_ROOT, writeJson } from './config'
+import { anthropicKey, claudeLogin, dataPath, getSettings, readJson, STUDIO_ROOT, writeJson } from './config'
 import type { User } from './auth'
 
 /* ============================================================================
@@ -171,7 +171,8 @@ function summarize(name: string, input: Record<string, unknown>): string {
 
 /** أخطاء الـSDK الشايعة بالعربي — والباقي زي ما هو من غير سطور التنبيهات */
 function friendly(raw: string): string {
-  if (/invalid api key|authentication_error|401/i.test(raw)) return 'مفتاح Anthropic غلط أو اتلغى — غيّره من الإعدادات.'
+  if (/invalid api key|authentication_error|401/i.test(raw)) return 'الدخول على Anthropic وقع — مفتاح غلط، أو دخول Claude Code انتهى (شغّل claude وسجّل تاني).'
+  if (/usage limit|limit reached|5-hour|weekly limit/i.test(raw)) return 'حد استخدام اشتراك Claude خلص — استنّى لحد ما يتجدّد.'
   if (/credit balance|billing|insufficient/i.test(raw)) return 'رصيد حساب Anthropic خلص — اشحنه من console.anthropic.com.'
   if (/rate.?limit|429|overloaded|529/i.test(raw)) return 'Anthropic مشغول دلوقتي — استنّى دقيقة وابعت «كمّل».'
   return raw
@@ -196,9 +197,16 @@ export async function sendMessage(chatId: string, text: string, user: User) {
   const chat = getChat(chatId)
   if (!chat) throw new Error('المحادثة مش موجودة')
   if (rt.running.has(chatId)) throw new Error('الوكيل لسه شغّال على الرسالة اللي فاتت')
-  const key = anthropicKey()
-  if (!key) throw new Error('مفتاح Anthropic مش متحط — من الإعدادات')
   const settings = getSettings()
+  const key = anthropicKey()
+  const subscription = settings.authMode === 'subscription'
+  if (subscription) {
+    if (!claudeLogin()) throw new Error('Claude Code مش داخل على الجهاز ده — شغّل claude وسجّل دخول')
+    if (user.id !== settings.ownerId) throw new Error('الوكيل شغّال باشتراك Claude الشخصي لصاحبه بس. علشان الفريق يستخدمه، حط مفتاح API من الإعدادات.')
+  } else if (!key) throw new Error('مفتاح Anthropic مش متحط — من الإعدادات')
+  /* وضع الاشتراك: من غير أي مفتاح في البيئة، فـClaude Code بيستخدم دخوله */
+  const { ANTHROPIC_API_KEY: _a, ANTHROPIC_AUTH_TOKEN: _t, ...baseEnv } = process.env
+  const env = subscription ? baseEnv : { ...baseEnv, ANTHROPIC_API_KEY: key }
 
   const abort = new AbortController()
   rt.running.set(chatId, abort)
@@ -237,7 +245,7 @@ export async function sendMessage(chatId: string, text: string, user: User) {
         includePartialMessages: true,
         maxBudgetUsd: settings.budgetUsd,
         abortController: abort,
-        env: { ...process.env, ANTHROPIC_API_KEY: key, CLAUDE_AGENT_SDK_CLIENT_APP: 'qumra-studio-dashboard/0.1' },
+        env: { ...env, CLAUDE_AGENT_SDK_CLIENT_APP: 'qumra-studio-dashboard/0.1' },
         stderr: (d) => (stderr = (stderr + d).slice(-2000)),
       },
     })

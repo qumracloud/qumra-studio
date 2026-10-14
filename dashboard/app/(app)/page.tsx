@@ -3,7 +3,7 @@ import { UiChat, UiFilm, UiMegaphone, UiRocket, UiSparkle } from '@/components/i
 import { VideoCard } from '@/components/VideoCard'
 import { listChats } from '@/lib/agent'
 import { currentUser } from '@/lib/auth'
-import { keysStatus } from '@/lib/config'
+import { agentBlocker } from '@/lib/config'
 import { studioStatus } from '@/lib/studio'
 
 /** طلبات جاهزة للوكيل — بتفتح محادثة جديدة بالنص ده تقدر تعدّله */
@@ -32,7 +32,7 @@ const STARTERS = [
 
 export default async function Home() {
   const [user, lessons, chats] = await Promise.all([currentUser(), studioStatus(), Promise.resolve(listChats().slice(0, 5))])
-  const keys = keysStatus()
+  const blocker = user ? agentBlocker(user.id) : null
   const course = lessons.filter((l) => l.kind === 'course')
   const ready = course.filter((l) => l.render === 'ok').length
   const flagged = lessons.reduce((n, l) => n + l.flagged, 0)
@@ -49,9 +49,9 @@ export default async function Home() {
         </p>
       </div>
 
-      {!keys.anthropic && (
+      {blocker && (
         <div className="error-box">
-          الوكيل مش هيشتغل من غير مفتاح Anthropic API.{' '}
+          {blocker}{' '}
           <Link href="/settings" style={{ fontWeight: 800 }}>
             حطّه من الإعدادات
           </Link>
