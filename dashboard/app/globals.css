@@ -1,0 +1,326 @@
+/* ============================================================================
+   هوية قُمرة — نفس توكنز الاستوديو (`src/brand/tokens.ts`): تيل غامق،
+   نعناعي، كهرماني، وخط Alexandria. اللوحة فاتحة، والشريط الجانبي غامق.
+   ========================================================================== */
+
+:root {
+  --surface: #ffffff;
+  --bg: #f4f7f7;
+  --line: #e3eaea;
+  --ink: #0b1517;
+  --ink2: #3d4545;
+  --muted: #5f6a6a;
+  --soft: #eaf2f3;
+  --tint: #f4faf8;
+  --brand: #207982;
+  --brand-ink: #0f4a4e;
+  --brand-deep: #0b3b3e;
+  --brand-900: #0a2528;
+  --mint: #7dd3c0;
+  --amber: #f8ac33;
+  --danger: #c94134;
+  --ok: #1f8a5b;
+  --hero-body: #bfd9d8;
+  --radius: 14px;
+  --shadow: 0 1px 2px rgb(11 59 62 / 0.06), 0 4px 16px rgb(11 59 62 / 0.05);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-alexandria), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: inherit;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid var(--brand);
+  outline-offset: 2px;
+}
+
+/* ── الأزرار ─────────────────────────────────────────────────────────── */
+.btn {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--brand-ink);
+  padding: 9px 16px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background 0.15s, border-color 0.15s;
+}
+.btn:hover {
+  background: var(--tint);
+  border-color: #cfdcdc;
+}
+.btn:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+.btn.primary {
+  background: var(--brand);
+  border-color: var(--brand);
+  color: #fff;
+}
+.btn.primary:hover {
+  background: var(--brand-ink);
+}
+.btn.danger {
+  color: var(--danger);
+}
+.btn.small {
+  padding: 5px 11px;
+  font-size: 13px;
+}
+
+/* ── الحقول ──────────────────────────────────────────────────────────── */
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 14px;
+  font-weight: 700;
+}
+.input {
+  width: 100%;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  border-radius: 10px;
+  padding: 10px 12px;
+  font-size: 15px;
+  font-weight: 500;
+}
+.input:focus {
+  outline: none;
+  border-color: var(--brand);
+  box-shadow: 0 0 0 3px rgb(32 121 130 / 0.12);
+}
+
+/* ── الكروت ──────────────────────────────────────────────────────────── */
+.card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+.card-pad {
+  padding: 20px;
+}
+.page-title {
+  font-size: 24px;
+  font-weight: 900;
+  margin: 0;
+}
+.muted {
+  color: var(--muted);
+}
+.error-box {
+  background: #fdf0ee;
+  color: var(--danger);
+  border: 1px solid #f3cfca;
+  border-radius: 10px;
+  padding: 10px 12px;
+  font-size: 14px;
+  font-weight: 600;
+}
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  border-radius: 999px;
+  padding: 3px 10px;
+  font-size: 12px;
+  font-weight: 800;
+  background: var(--soft);
+  color: var(--ink2);
+  white-space: nowrap;
+}
+.chip.ok {
+  background: #e3f4ec;
+  color: var(--ok);
+}
+.chip.stale {
+  background: #fff3df;
+  color: #9a5b00;
+}
+.chip.none {
+  background: var(--bg);
+  color: var(--muted);
+}
+.chip.bad {
+  background: #fdeceb;
+  color: var(--danger);
+}
+
+/* ── الشكل العام: شريط جانبي + محتوى ───────────────────────────────── */
+.shell {
+  display: grid;
+  grid-template-columns: 248px minmax(0, 1fr);
+  min-height: 100vh;
+}
+.side {
+  background: var(--brand-deep);
+  background-image: repeating-linear-gradient(90deg, rgb(255 255 255 / 0.03) 0 1px, transparent 1px 64px);
+  color: #fff;
+  padding: 22px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  position: sticky;
+  top: 0;
+  height: 100vh;
+}
+.side-logo {
+  width: 92px;
+  height: 38px;
+  color: #fff;
+  margin: 0 10px 4px;
+}
+.side-sub {
+  margin: 0 10px 18px;
+  font-size: 12px;
+  color: var(--mint);
+  font-weight: 700;
+}
+.nav-link {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  text-decoration: none;
+  color: var(--hero-body);
+  font-weight: 700;
+  font-size: 15px;
+}
+.nav-link:hover {
+  background: rgb(255 255 255 / 0.06);
+  color: #fff;
+}
+.nav-link[aria-current='page'] {
+  background: rgb(125 211 192 / 0.14);
+  color: #fff;
+}
+.side-foot {
+  margin-top: auto;
+  border-top: 1px solid rgb(255 255 255 / 0.1);
+  padding: 14px 10px 0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+}
+.main {
+  padding: 28px 32px 64px;
+  min-width: 0;
+}
+.main-inner {
+  max-width: 1240px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+@media (max-width: 900px) {
+  .shell {
+    grid-template-columns: 1fr;
+  }
+  .side {
+    position: static;
+    height: auto;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    padding: 12px 16px;
+  }
+  .side-sub,
+  .side-foot {
+    display: none;
+  }
+  .side-logo {
+    margin: 0 4px 0 12px;
+  }
+  .nav-link {
+    padding: 8px 10px;
+    font-size: 14px;
+  }
+  .main {
+    padding: 20px 16px 48px;
+  }
+}
+
+/* ── شبكات ───────────────────────────────────────────────────────────── */
+.stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 14px;
+}
+.stat {
+  padding: 18px 20px;
+}
+.stat-num {
+  font-size: 30px;
+  font-weight: 900;
+  line-height: 1.2;
+}
+.stat-label {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--muted);
+}
+.grid-videos {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 16px;
+}
+.video-card {
+  overflow: hidden;
+  text-decoration: none;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+.video-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 28px rgb(11 59 62 / 0.12);
+}
+.thumb {
+  aspect-ratio: 16 / 9;
+  width: 100%;
+  object-fit: cover;
+  display: block;
+  background: var(--brand-deep);
+}
+.thumb-ph {
+  aspect-ratio: 16 / 9;
+  display: grid;
+  place-items: center;
+  background: var(--brand-deep);
+  color: var(--mint);
+}

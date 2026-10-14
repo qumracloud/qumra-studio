@@ -17,7 +17,8 @@
     "batch": "node scripts/batch.ts",
     "thumbs": "node scripts/thumbs.ts",
     "youtube": "node scripts/youtube.ts",
-    "icons": "node scripts/icons.ts"
+    "icons": "node scripts/icons.ts",
+    "dashboard": "pnpm --filter qumra-studio-dashboard dev"
   },
   "dependencies": {
     "react": "^19.0.0",
