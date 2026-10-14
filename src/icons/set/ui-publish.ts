@@ -1,0 +1,3 @@
+import { icon } from '../create.tsx'
+
+export default icon("ui-publish", "نشر", [["defs",{}],["path",{"fill":"currentColor","fillRule":"nonzero","stroke":"currentColor","strokeWidth":"0","strokeLinejoin":"round","strokeLinecap":"round","d":"M13.1 9.9 10.4 12.6a2.05 2.05 0 0 1-2.9-2.9l7.05-7.05a2.05 2.05 0 0 1 2.9 0l7.05 7.05a2.05 2.05 0 0 1-2.9 2.9L18.9 9.9v9.7a2.9 2.9 0 0 1-5.8 0Z"}],["path",{"fill":"var(--qi-accent,#E8A94F)","fillRule":"nonzero","stroke":"var(--qi-accent,#E8A94F)","strokeWidth":"0","strokeLinejoin":"round","strokeLinecap":"round","d":"M5.2 18.2a1.8 1.8 0 0 1 1.8 1.8v4.2a1.4 1.4 0 0 0 1.4 1.4h15.2a1.4 1.4 0 0 0 1.4-1.4V20a1.8 1.8 0 0 1 3.6 0v4.2a4 4 0 0 1-4 4H7.4a4 4 0 0 1-4-4V20a1.8 1.8 0 0 1 1.8-1.8Z"}]])

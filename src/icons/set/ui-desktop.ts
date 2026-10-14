@@ -1,0 +1,3 @@
+import { icon } from '../create.tsx'
+
+export default icon("ui-desktop", "سطح المكتب", [["defs",{}],["path",{"fill":"currentColor","fillRule":"evenodd","stroke":"currentColor","strokeWidth":"0","strokeLinejoin":"round","strokeLinecap":"round","d":"M6.6 4.6h18.8a4.2 4.2 0 0 1 4.2 4.2v10.4a4.2 4.2 0 0 1-4.2 4.2H6.6a4.2 4.2 0 0 1-4.2-4.2V8.8a4.2 4.2 0 0 1 4.2-4.2Zm.4 4.2a.8.8 0 0 0-.8.8v9.2a.8.8 0 0 0 .8.8h18a.8.8 0 0 0 .8-.8V9.6a.8.8 0 0 0-.8-.8Z"}],["path",{"fill":"currentColor","fillRule":"nonzero","stroke":"currentColor","strokeWidth":"0","strokeLinejoin":"round","strokeLinecap":"round","d":"M14.2 22h3.6v3.2h-3.6ZM12.2 24.6h7.6a1.8 1.8 0 0 1 0 3.6h-7.6a1.8 1.8 0 0 1 0-3.6Z"}]])

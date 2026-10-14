@@ -1,0 +1,3 @@
+import { icon } from '../create.tsx'
+
+export default icon("flag-ps", "علم فلسطين", [["defs",{},[["clipPath",{"id":"flag-ps-frame"},[["rect",{"x":"2.0","y":"6.667","width":"28.0","height":"18.667","rx":"3.60"}]]]]],["g",{"className":"fl-wave"},[["g",{"clipPath":"url(#flag-ps-frame)"},[["svg",{"x":"2.0","y":"6.667","width":"28.0","height":"18.667","viewBox":"2.0 9.000 28.0 14.000","preserveAspectRatio":"none"},[["path",{"fill":"#009639","d":"M2.00 9.00L29.99 9.00L30.00 22.99L2.00 23.00Z"}],["path",{"fill":"#FFFFFF","d":"M2.00 9.00L29.99 9.00L30.00 18.33L2.01 18.33Z"}],["path",{"fill":"#000000","d":"M2.00 9.00L29.99 9.00L30.00 13.67L2.01 13.67Z"}],["path",{"fill":"#ED2E38","d":"M2.00 9.00L11.33 16.00L2.00 23.00Z"}]]]]]]]])

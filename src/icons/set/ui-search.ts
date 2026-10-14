@@ -1,0 +1,3 @@
+import { icon } from '../create.tsx'
+
+export default icon("ui-search", "بحث", [["defs",{}],["path",{"fill":"currentColor","fillRule":"evenodd","stroke":"currentColor","strokeWidth":"0","strokeLinejoin":"round","strokeLinecap":"round","d":"M13.6 2.4a11.2 11.2 0 1 1 0 22.4 11.2 11.2 0 0 1 0-22.4ZM13.6 7.2a6.4 6.4 0 1 0 0 12.8 6.4 6.4 0 0 0 0-12.8Z"}],["path",{"fill":"var(--qi-accent,#E8A94F)","fillRule":"nonzero","stroke":"var(--qi-accent,#E8A94F)","strokeWidth":"0","strokeLinejoin":"round","strokeLinecap":"round","d":"M21.2 21.2a2.35 2.35 0 0 1 3.32 0l4.8 4.8a2.35 2.35 0 0 1-3.32 3.32l-4.8-4.8a2.35 2.35 0 0 1 0-3.32Z"}]])

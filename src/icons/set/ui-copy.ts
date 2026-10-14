@@ -1,0 +1,3 @@
+import { icon } from '../create.tsx'
+
+export default icon("ui-copy", "نسخ", [["defs",{}],["path",{"fill":"var(--qi-accent,#E8A94F)","fillRule":"evenodd","stroke":"var(--qi-accent,#E8A94F)","strokeWidth":"0","strokeLinejoin":"round","strokeLinecap":"round","d":"M6.6 2.6h9.4a4 4 0 0 1 4 4v9.4a4 4 0 0 1 -4 4h-9.4a4 4 0 0 1 -4 -4v-9.4a4 4 0 0 1 4 -4ZM15.2 9.8h9.8a5.4 5.4 0 0 1 5.4 5.4v9.8a5.4 5.4 0 0 1 -5.4 5.4h-9.8a5.4 5.4 0 0 1 -5.4 -5.4v-9.8a5.4 5.4 0 0 1 5.4 -5.4Z"}],["path",{"fill":"currentColor","fillRule":"nonzero","stroke":"currentColor","strokeWidth":"0","strokeLinejoin":"round","strokeLinecap":"round","d":"M15.6 12h9a3.6 3.6 0 0 1 3.6 3.6v9a3.6 3.6 0 0 1 -3.6 3.6h-9a3.6 3.6 0 0 1 -3.6 -3.6v-9a3.6 3.6 0 0 1 3.6 -3.6Z"}]])

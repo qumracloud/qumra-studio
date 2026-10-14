@@ -1,0 +1,3 @@
+import { icon } from '../create.tsx'
+
+export default icon("flag-so", "علم الصومال", [["defs",{},[["clipPath",{"id":"flag-so-frame"},[["rect",{"x":"2.0","y":"6.667","width":"28.0","height":"18.667","rx":"3.60"}]]]]],["g",{"className":"fl-wave"},[["g",{"clipPath":"url(#flag-so-frame)"},[["svg",{"x":"2.0","y":"6.667","width":"28.0","height":"18.667","viewBox":"2.0 6.667 28.0 18.667","preserveAspectRatio":"none"},[["path",{"fill":"none","stroke":"#418FDE","strokeWidth":"28.000","d":"M16.00 25.33L16.00 6.67"}],["path",{"fill":"#FFFFFF","d":"M16.00 11.51L17.01 14.61L20.27 14.61L17.63 16.53L18.64 19.63L16.00 17.72L13.36 19.63L14.37 16.53L11.73 14.61L14.99 14.61Z"}]]]]]]]])

@@ -1,0 +1,3 @@
+import { icon } from '../create.tsx'
+
+export default icon("device-mobile", "هاتف", [["defs",{},[["linearGradient",{"id":"dvm-m","x1":"0","y1":"0","x2":"0.55","y2":"1"},[["stop",{"offset":"0","stopColor":"#3E8C93"}],["stop",{"offset":"1","stopColor":"#1D5259"}]]],["linearGradient",{"id":"dvm-a","x1":"0","y1":"0","x2":"0.6","y2":"1"},[["stop",{"offset":"0","stopColor":"#F4C57A"}],["stop",{"offset":"1","stopColor":"#E8A94F"}]]]]],["rect",{"className":"body","x":"8.6","y":"2.6","width":"14.8","height":"26.8","rx":"3.2","fill":"url(#dvm-m)"}],["rect",{"x":"10.6","y":"6","width":"10.8","height":"18.4","rx":"1.2","fill":"#EAF2F3","fillOpacity":".92"}],["rect",{"className":"knob","x":"13.4","y":"25.8","width":"5.2","height":"1.6","rx":".8","fill":"url(#dvm-a)"}]])

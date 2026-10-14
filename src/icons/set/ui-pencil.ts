@@ -1,0 +1,3 @@
+import { icon } from '../create.tsx'
+
+export default icon("ui-pencil", "تعديل", [["defs",{}],["path",{"fill":"currentColor","fillRule":"nonzero","stroke":"currentColor","strokeWidth":"1.6","strokeLinejoin":"round","strokeLinecap":"round","d":"M21.6 4.9a3.9 3.9 0 0 1 5.51 0 3.9 3.9 0 0 1 0 5.51l-1.5 1.5-5.51-5.51 1.5-1.5Z"}],["path",{"fill":"currentColor","fillRule":"evenodd","stroke":"currentColor","strokeWidth":"1.6","strokeLinejoin":"round","strokeLinecap":"round","d":"M20.1 6.4 25.6 11.9 13.6 23.9 8.1 18.4ZM10.7 15.8 16.2 21.3 14.2 23.3 8.7 17.8Z"}],["path",{"fill":"var(--qi-accent,#E8A94F)","fillRule":"nonzero","stroke":"var(--qi-accent,#E8A94F)","strokeWidth":"1.6","strokeLinejoin":"round","strokeLinecap":"round","d":"M8.1 18.4 13.6 23.9 6.25 25.75Z"}]])

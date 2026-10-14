@@ -1,0 +1,3 @@
+import { icon } from '../create.tsx'
+
+export default icon("notifications-none", "لا إشعارات", [["defs",{},[["linearGradient",{"id":"ntn-m","x1":"0","y1":"0","x2":"0.55","y2":"1"},[["stop",{"offset":"0","stopColor":"#3E8C93"}],["stop",{"offset":"1","stopColor":"#1D5259"}]]],["linearGradient",{"id":"ntn-d","x1":"0","y1":"0","x2":"0.55","y2":"1"},[["stop",{"offset":"0","stopColor":"#357F87"}],["stop",{"offset":"1","stopColor":"#163E44"}]]]]],["path",{"className":"bell","fill":"url(#ntn-m)","d":"M16 3.4a1.9 1.9 0 0 1 1.9 1.9v.5A8.6 8.6 0 0 1 24.6 14v4.6l2.1 3a1.6 1.6 0 0 1-1.3 2.5H6.6a1.6 1.6 0 0 1-1.3-2.5l2.1-3V14a8.6 8.6 0 0 1 6.7-8.2v-.5A1.9 1.9 0 0 1 16 3.4Z"}],["path",{"fill":"url(#ntn-d)","d":"M12.2 25.6h7.6a3.8 3.8 0 0 1-7.6 0Z"}]])

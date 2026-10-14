@@ -1,0 +1,3 @@
+import { icon } from '../create.tsx'
+
+export default icon("ui-archive", "أرشفة", [["defs",{}],["path",{"fill":"currentColor","fillRule":"nonzero","stroke":"currentColor","strokeWidth":"0","strokeLinejoin":"round","strokeLinecap":"round","d":"M4.8 4.6h22.4a2.2 2.2 0 0 1 2.2 2.2v2a2.2 2.2 0 0 1 -2.2 2.2h-22.4a2.2 2.2 0 0 1 -2.2 -2.2v-2a2.2 2.2 0 0 1 2.2 -2.2Z"}],["path",{"fill":"currentColor","fillRule":"evenodd","stroke":"currentColor","strokeWidth":"0","strokeLinejoin":"round","strokeLinecap":"round","d":"M4.6 13h22.8v11a4 4 0 0 1-4 4H8.6a4 4 0 0 1-4-4ZM14.2 16.4h3.6a1.6 1.6 0 0 1 1.6 1.6v0a1.6 1.6 0 0 1 -1.6 1.6h-3.6a1.6 1.6 0 0 1 -1.6 -1.6v0a1.6 1.6 0 0 1 1.6 -1.6Z"}]])

@@ -1,0 +1,3 @@
+import { icon } from '../create.tsx'
+
+export default icon("ui-mail", "بريد", [["defs",{}],["g",{"transform":"matrix(0.95205 0 0 0.95205 0.7671 0.7671)"},[["path",{"fill":"currentColor","fillRule":"nonzero","stroke":"currentColor","strokeWidth":"0","strokeLinejoin":"round","strokeLinecap":"round","d":"M5.2 6.2h21.6a3.8 3.8 0 0 1 3.8 3.8v.5l-13.55 8.13a2 2 0 0 1-2.1 0L1.4 10.5V10a3.8 3.8 0 0 1 3.8-3.8Z"}],["path",{"fill":"currentColor","fillRule":"nonzero","stroke":"currentColor","strokeWidth":"0","strokeLinejoin":"round","strokeLinecap":"round","d":"M1.4 14.7l11.55 6.93a4 4 0 0 0 4.1 0L28.6 14.7V22a3.8 3.8 0 0 1-3.8 3.8H5.2A3.8 3.8 0 0 1 1.4 22Z"}]]]])

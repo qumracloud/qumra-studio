@@ -1,0 +1,3 @@
+import { icon } from '../create.tsx'
+
+export default icon("ui-template", "قالب", [["defs",{}],["path",{"fill":"currentColor","fillRule":"nonzero","stroke":"currentColor","strokeWidth":"0","strokeLinejoin":"round","strokeLinecap":"round","d":"M6 15h6.4a2.4 2.4 0 0 1 2.4 2.4v6.8a2.4 2.4 0 0 1 -2.4 2.4h-6.4a2.4 2.4 0 0 1 -2.4 -2.4v-6.8a2.4 2.4 0 0 1 2.4 -2.4ZM19.6 15h6.4a2.4 2.4 0 0 1 2.4 2.4v6.8a2.4 2.4 0 0 1 -2.4 2.4h-6.4a2.4 2.4 0 0 1 -2.4 -2.4v-6.8a2.4 2.4 0 0 1 2.4 -2.4Z"}],["path",{"fill":"currentColor","fillRule":"nonzero","stroke":"currentColor","strokeWidth":"0","strokeLinejoin":"round","strokeLinecap":"round","d":"M6 5.4h20a2.4 2.4 0 0 1 2.4 2.4v2.2a2.4 2.4 0 0 1 -2.4 2.4h-20a2.4 2.4 0 0 1 -2.4 -2.4v-2.2a2.4 2.4 0 0 1 2.4 -2.4Z"}]])

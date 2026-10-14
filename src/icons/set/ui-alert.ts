@@ -1,0 +1,3 @@
+import { icon } from '../create.tsx'
+
+export default icon("ui-alert", "تنبيه", [["defs",{}],["path",{"fill":"currentColor","fillRule":"nonzero","stroke":"currentColor","strokeWidth":"0","strokeLinejoin":"round","strokeLinecap":"round","d":"M16 3.4a12.6 12.6 0 1 1 0 25.2 12.6 12.6 0 0 1 0-25.2Z"}],["path",{"fill":"var(--qi-accent,#E8A94F)","fillRule":"nonzero","stroke":"var(--qi-accent,#E8A94F)","strokeWidth":"0","strokeLinejoin":"round","strokeLinecap":"round","d":"M16 8.8a1.95 1.95 0 0 0-1.95 1.95v6.3a1.95 1.95 0 0 0 3.9 0v-6.3A1.95 1.95 0 0 0 16 8.8ZM16 19.8a2.1 2.1 0 1 0 0 4.2 2.1 2.1 0 0 0 0-4.2Z"}]])

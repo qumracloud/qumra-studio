@@ -1,0 +1,3 @@
+import { icon } from '../create.tsx'
+
+export default icon("ui-layers", "طبقات", [["defs",{}],["path",{"fill":"var(--qi-accent,#E8A94F)","fillRule":"nonzero","stroke":"var(--qi-accent,#E8A94F)","strokeWidth":"2","strokeLinejoin":"round","strokeLinecap":"round","d":"M16 3.8 27.6 9.6 16 15.4 4.4 9.6Z"}],["path",{"fill":"currentColor","fillRule":"nonzero","stroke":"currentColor","strokeWidth":"2","strokeLinejoin":"round","strokeLinecap":"round","d":"M4.4 14.2 16 20 27.6 14.2 27.6 16.8 16 22.6 4.4 16.8Z"}],["path",{"fill":"currentColor","fillRule":"nonzero","stroke":"currentColor","strokeWidth":"2","strokeLinejoin":"round","strokeLinecap":"round","d":"M4.4 19.6 16 25.4 27.6 19.6 27.6 22.2 16 28 4.4 22.2Z"}]])

@@ -1,0 +1,16 @@
+# التبعيات والبيئات
+node_modules
+.whisper
+.next
+dist
+
+# أسرار — مفتاح ElevenLabs/Anthropic وجلسة الدخول على قُمرة
+.env
+.auth
+data/
+
+# بيتولّد من جديد بأمر (التصدير، اللقط) — الصوت لأ: اتدفع فيه رصيد
+out
+public/shots
+public/thumbs
+*.tsbuildinfo

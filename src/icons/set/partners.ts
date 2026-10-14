@@ -1,0 +1,3 @@
+import { icon } from '../create.tsx'
+
+export default icon("partners", "الشراكات", [["defs",{},[["linearGradient",{"id":"pt-s","x1":"0","y1":"0","x2":"0.55","y2":"1"},[["stop",{"offset":"0","stopColor":"#3E8C93"}],["stop",{"offset":"1","stopColor":"#1D5259"}]]]]],["g",{"className":"shield"},[["path",{"fill":"url(#pt-s)","d":"M16 2.6 27.7 6.5v9.1c0 6.7-4.45 11.9-11.7 13.8C8.75 27.5 4.3 22.3 4.3 15.6V6.5L16 2.6Z"}],["path",{"fill":"#EAF2F3","fillOpacity":".14","d":"M16 2.6v26.8C8.75 27.5 4.3 22.3 4.3 15.6V6.5L16 2.6Z"}]]],["g",{"className":"mark","fill":"none","stroke":"#F4C57A","strokeWidth":"2.5","strokeLinecap":"round","strokeLinejoin":"round"},[["path",{"d":"m9.6 15.2 4.3-4.05a2.5 2.5 0 0 1 3.4-.05l5.1 4.5"}],["path",{"d":"m14.4 17.1 3 2.65M12 19.4l3 2.65"}]]]])

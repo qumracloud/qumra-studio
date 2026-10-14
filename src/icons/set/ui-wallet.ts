@@ -1,0 +1,3 @@
+import { icon } from '../create.tsx'
+
+export default icon("ui-wallet", "محفظة", [["defs",{}],["g",{"transform":"matrix(0.97887 0 0 0.97887 0.1423 -0.8366)"},[["path",{"fill":"currentColor","fillRule":"nonzero","stroke":"currentColor","strokeWidth":"0","strokeLinejoin":"round","strokeLinecap":"round","d":"M6.2 6.4h15.6a4 4 0 0 1 4 4v.6H6.2a2 2 0 0 1 0-4Z"}],["path",{"fill":"currentColor","fillRule":"evenodd","stroke":"currentColor","strokeWidth":"0","strokeLinejoin":"round","strokeLinecap":"round","d":"M4.4 10.4h21.6a4.4 4.4 0 0 1 4.4 4.4v8.8a4.4 4.4 0 0 1-4.4 4.4H6.4A4.4 4.4 0 0 1 2 23.6V12.8a2.4 2.4 0 0 1 2.4-2.4ZM22.6 16.6a2.6 2.6 0 1 0 0 5.2 2.6 2.6 0 0 0 0-5.2Z"}]]]])

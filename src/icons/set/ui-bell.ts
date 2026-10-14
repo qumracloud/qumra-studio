@@ -1,0 +1,3 @@
+import { icon } from '../create.tsx'
+
+export default icon("ui-bell", "إشعار", [["defs",{}],["g",{"transform":"matrix(0.96864 0 0 0.96864 0.5017 -0.031)"},[["path",{"fill":"currentColor","fillRule":"nonzero","stroke":"currentColor","strokeWidth":"0","strokeLinejoin":"round","strokeLinecap":"round","d":"M16 2.2a2.3 2.3 0 0 1 2.3 2.3v.9a9.6 9.6 0 0 1 7.3 9.32v4.36l2.1 3.5a1.9 1.9 0 0 1-1.63 2.88H5.93a1.9 1.9 0 0 1-1.63-2.88l2.1-3.5v-4.36A9.6 9.6 0 0 1 13.7 5.4v-.9A2.3 2.3 0 0 1 16 2.2Z"}],["path",{"fill":"currentColor","fillRule":"nonzero","stroke":"currentColor","strokeWidth":"0","strokeLinejoin":"round","strokeLinecap":"round","d":"M11.9 26.8h8.2a4.1 4.1 0 0 1-8.2 0Z"}]]]])

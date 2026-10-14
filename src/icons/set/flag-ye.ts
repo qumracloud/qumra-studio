@@ -1,0 +1,3 @@
+import { icon } from '../create.tsx'
+
+export default icon("flag-ye", "علم اليمن", [["defs",{},[["clipPath",{"id":"flag-ye-frame"},[["rect",{"x":"2.0","y":"6.667","width":"28.0","height":"18.667","rx":"3.60"}]]]]],["g",{"className":"fl-wave"},[["g",{"clipPath":"url(#flag-ye-frame)"},[["svg",{"x":"2.0","y":"6.667","width":"28.0","height":"18.667","viewBox":"2.0 6.667 28.0 18.667","preserveAspectRatio":"none"},[["path",{"fill":"#000000","d":"M2.00 6.67L29.99 6.67L30.00 25.33L2.00 25.33Z"}],["path",{"fill":"#FFFFFF","d":"M2.00 6.67L29.99 6.67L30.00 19.11L2.01 19.11Z"}],["path",{"fill":"#CE1126","d":"M2.00 6.67L29.99 6.67L30.00 12.88L2.00 12.89Z"}]]]]]]]])

@@ -1,0 +1,3 @@
+import { icon } from '../create.tsx'
+
+export default icon("ui-chat", "محادثات", [["defs",{}],["path",{"fill":"currentColor","fillRule":"evenodd","stroke":"currentColor","strokeWidth":"0","strokeLinejoin":"round","strokeLinecap":"round","d":"M4 9.4A5.4 5.4 0 0 1 9.4 4h13.2A5.4 5.4 0 0 1 28 9.4v8.2a5.4 5.4 0 0 1-5.4 5.4H13l-5.6 4.4a1 1 0 0 1-1.6-.8V23A5.4 5.4 0 0 1 4 17.6V9.4ZM10.4 11.3a2.2 2.2 0 1 0 0 4.4 2.2 2.2 0 0 0 0-4.4ZM16 11.3a2.2 2.2 0 1 0 0 4.4 2.2 2.2 0 0 0 0-4.4ZM21.6 11.3a2.2 2.2 0 1 0 0 4.4 2.2 2.2 0 0 0 0-4.4Z"}],["path",{"fill":"var(--qi-accent,#E8A94F)","fillRule":"nonzero","stroke":"var(--qi-accent,#E8A94F)","strokeWidth":"0","strokeLinejoin":"round","strokeLinecap":"round","d":"M21.6 11.3a2.2 2.2 0 1 0 0 4.4 2.2 2.2 0 0 0 0-4.4Z"}]])

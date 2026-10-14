@@ -1,0 +1,3 @@
+import { icon } from '../create.tsx'
+
+export default icon("device-tablet", "لوح", [["defs",{},[["linearGradient",{"id":"dvt-m","x1":"0","y1":"0","x2":"0.55","y2":"1"},[["stop",{"offset":"0","stopColor":"#3E8C93"}],["stop",{"offset":"1","stopColor":"#1D5259"}]]],["linearGradient",{"id":"dvt-a","x1":"0","y1":"0","x2":"0.6","y2":"1"},[["stop",{"offset":"0","stopColor":"#F4C57A"}],["stop",{"offset":"1","stopColor":"#E8A94F"}]]]]],["rect",{"className":"body","x":"5.4","y":"2.8","width":"21.2","height":"26.4","rx":"3","fill":"url(#dvt-m)"}],["rect",{"x":"7.6","y":"6.2","width":"16.8","height":"17.6","rx":"1.2","fill":"#EAF2F3","fillOpacity":".92"}],["circle",{"className":"knob","cx":"16","cy":"26.4","r":"1.5","fill":"url(#dvt-a)"}]])

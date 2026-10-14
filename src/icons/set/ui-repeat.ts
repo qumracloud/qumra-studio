@@ -1,0 +1,3 @@
+import { icon } from '../create.tsx'
+
+export default icon("ui-repeat", "تكرار", [["defs",{}],["g",{"transform":"matrix(0.90446 0 0 0.90446 1.5287 1.5287)"},[["g",{"fill":"none","stroke":"currentColor","strokeWidth":"3.6","strokeLinecap":"round","strokeLinejoin":"round"},[["path",{"d":"M6.4 13.4V10.6A4.4 4.4 0 0 1 10.8 6.2h14.6"}],["path",{"d":"M25.6 18.6v2.8a4.4 4.4 0 0 1-4.4 4.4H6.6"}]]],["g",{"fill":"none","stroke":"var(--qi-accent,#E8A94F)","strokeWidth":"3.6","strokeLinecap":"round","strokeLinejoin":"round"},[["path",{"d":"M21.6 2.6 25.2 6.2 21.6 9.8"}],["path",{"d":"M10.4 29.4 6.8 25.8l3.6-3.6"}]]]]]])

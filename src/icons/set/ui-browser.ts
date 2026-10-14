@@ -1,0 +1,3 @@
+import { icon } from '../create.tsx'
+
+export default icon("ui-browser", "المتصفّح", [["defs",{}],["path",{"fill":"currentColor","fillRule":"evenodd","stroke":"currentColor","strokeWidth":"0","strokeLinejoin":"round","strokeLinecap":"round","d":"M5.6 5.4h20.8a3.4 3.4 0 0 1 3.4 3.4v14.4a3.4 3.4 0 0 1 -3.4 3.4h-20.8a3.4 3.4 0 0 1 -3.4 -3.4v-14.4a3.4 3.4 0 0 1 3.4 -3.4ZM6.2 8.2a1.5 1.5 0 1 0 0 3.0a1.5 1.5 0 1 0 0 -3.0ZM11 8.2a1.5 1.5 0 1 0 0 3.0a1.5 1.5 0 1 0 0 -3.0ZM15.8 8.2a1.5 1.5 0 1 0 0 3.0a1.5 1.5 0 1 0 0 -3.0ZM7.2 14.4h17.6a1.8 1.8 0 0 1 1.8 1.8v5.8a1.8 1.8 0 0 1 -1.8 1.8h-17.6a1.8 1.8 0 0 1 -1.8 -1.8v-5.8a1.8 1.8 0 0 1 1.8 -1.8Z"}]])

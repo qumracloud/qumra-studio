@@ -1,0 +1,3 @@
+import { icon } from '../create.tsx'
+
+export default icon("dark-mode", "الوضع الداكن", [["defs",{},[["linearGradient",{"id":"dm-m","x1":"0","y1":"0","x2":"0.55","y2":"1"},[["stop",{"offset":"0","stopColor":"#3E8C93"}],["stop",{"offset":"1","stopColor":"#1D5259"}]]],["linearGradient",{"id":"dm-a","x1":"0","y1":"0","x2":"0.6","y2":"1"},[["stop",{"offset":"0","stopColor":"#F4C57A"}],["stop",{"offset":"1","stopColor":"#E8A94F"}]]]]],["path",{"className":"moon","fill":"url(#dm-m)","d":"M14.5 4.2A12.2 12.2 0 1 0 27.8 17.5 9.2 9.2 0 0 1 14.5 4.2Z"}],["path",{"className":"star","fill":"url(#dm-a)","d":"m23.2 5.6 1.15 2.75 2.75 1.15-2.75 1.15-1.15 2.75-1.15-2.75-2.75-1.15 2.75-1.15Z"}]])

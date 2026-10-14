@@ -1,0 +1,3 @@
+import { icon } from '../create.tsx'
+
+export default icon("flag-ae", "علم الإمارات", [["defs",{},[["clipPath",{"id":"flag-ae-frame"},[["rect",{"x":"2.0","y":"6.667","width":"28.0","height":"18.667","rx":"3.60"}]]]]],["g",{"className":"fl-wave"},[["g",{"clipPath":"url(#flag-ae-frame)"},[["svg",{"x":"2.0","y":"6.667","width":"28.0","height":"18.667","viewBox":"2.0 9.000 28.0 14.000","preserveAspectRatio":"none"},[["path",{"fill":"#00843D","d":"M2.00 9.00L29.99 9.00L30.00 22.99L2.00 23.00Z"}],["path",{"fill":"#FFFFFF","d":"M2.00 13.67L29.99 13.67L30.00 23.00L2.01 23.00Z"}],["path",{"fill":"#000000","d":"M2.00 18.33L29.99 18.33L30.00 23.00L2.01 23.00Z"}],["path",{"fill":"#C8102E","d":"M2.00 9.00L9.00 9.01L8.99 23.00L2.00 23.00Z"}]]]]]]]])

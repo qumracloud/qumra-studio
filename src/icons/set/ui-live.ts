@@ -1,0 +1,3 @@
+import { icon } from '../create.tsx'
+
+export default icon("ui-live", "مباشر", [["defs",{}],["g",{"transform":"matrix(0.83792 0 0 0.83792 2.5932 2.5932)"},[["path",{"fill":"var(--qi-accent,#E8A94F)","fillRule":"nonzero","stroke":"var(--qi-accent,#E8A94F)","strokeWidth":"0","strokeLinejoin":"round","strokeLinecap":"round","d":"M16 12.6a3.4 3.4 0 1 0 0 6.8a3.4 3.4 0 1 0 0 -6.8Z"}],["g",{"fill":"none","stroke":"currentColor","strokeWidth":"3.2","strokeLinecap":"round","strokeLinejoin":"round"},[["path",{"d":"M10.2 21.8a8.2 8.2 0 0 1 0-11.6"}],["path",{"d":"M21.8 10.2a8.2 8.2 0 0 1 0 11.6"}],["path",{"d":"M5.6 26.4a14.7 14.7 0 0 1 0-20.8"}],["path",{"d":"M26.4 5.6a14.7 14.7 0 0 1 0 20.8"}]]]]]])

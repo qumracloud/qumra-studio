@@ -1,0 +1,3 @@
+import { icon } from '../create.tsx'
+
+export default icon("ui-calendar", "تاريخ", [["defs",{}],["path",{"fill":"currentColor","fillRule":"nonzero","stroke":"currentColor","strokeWidth":"0","strokeLinejoin":"round","strokeLinecap":"round","d":"M10 2.6a1.9 1.9 0 0 1 1.9 1.9v1.1h8.2V4.5a1.9 1.9 0 1 1 3.8 0v1.1h1.5A4 4 0 0 1 29.4 9.6v1.8H2.6V9.6a4 4 0 0 1 4-4h1.5V4.5A1.9 1.9 0 0 1 10 2.6Z"}],["path",{"fill":"currentColor","fillRule":"evenodd","stroke":"currentColor","strokeWidth":"0","strokeLinejoin":"round","strokeLinecap":"round","d":"M2.6 15h26.8v10.4a4 4 0 0 1-4 4H6.6a4 4 0 0 1-4-4ZM9.6 18.6a1.7 1.7 0 1 0 0 3.4 1.7 1.7 0 0 0 0-3.4ZM16 18.6a1.7 1.7 0 1 0 0 3.4 1.7 1.7 0 0 0 0-3.4ZM22.4 18.6a1.7 1.7 0 1 0 0 3.4 1.7 1.7 0 0 0 0-3.4Z"}]])

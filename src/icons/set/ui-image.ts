@@ -1,0 +1,3 @@
+import { icon } from '../create.tsx'
+
+export default icon("ui-image", "صورة", [["defs",{}],["g",{"fill":"currentColor","stroke":"currentColor","strokeLinejoin":"round"},[["path",{"fillRule":"evenodd","strokeWidth":"0","d":"M7.2 5h17.6a4.4 4.4 0 0 1 4.4 4.4v13.2a4.4 4.4 0 0 1-4.4 4.4H7.2a4.4 4.4 0 0 1-4.4-4.4V9.4A4.4 4.4 0 0 1 7.2 5Zm0 3.8a.6.6 0 0 0-.6.6v13.2a.6.6 0 0 0 .6.6h17.6a.6.6 0 0 0 .6-.6V9.4a.6.6 0 0 0-.6-.6Z"}],["circle",{"fill":"var(--qi-accent,#E8A94F)","cx":"11.7","cy":"13.1","r":"2.3","strokeWidth":"0"}],["path",{"strokeWidth":"0","d":"M6.6 22.6v-1.4l4.3-4.3a1.7 1.7 0 0 1 2.4 0l3.1 3.1 3.3-3.3a1.7 1.7 0 0 1 2.4 0l3.3 3.3v2.6H7.2a.6.6 0 0 1-.6-.6Z"}]]]])

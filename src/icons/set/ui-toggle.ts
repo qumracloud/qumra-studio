@@ -1,0 +1,3 @@
+import { icon } from '../create.tsx'
+
+export default icon("ui-toggle", "نعم/لا", [["defs",{}],["g",{"transform":"matrix(0.97887 0 0 0.97887 0.338 0.338)"},[["path",{"fill":"currentColor","fillRule":"nonzero","stroke":"currentColor","strokeWidth":"0","strokeLinejoin":"round","strokeLinecap":"round","d":"M9.6 8.2h12.8a7.8 7.8 0 0 1 7.8 7.8v0a7.8 7.8 0 0 1 -7.8 7.8h-12.8a7.8 7.8 0 0 1 -7.8 -7.8v0a7.8 7.8 0 0 1 7.8 -7.8Z"}],["path",{"fill":"var(--qi-accent,#E8A94F)","fillRule":"nonzero","stroke":"var(--qi-accent,#E8A94F)","strokeWidth":"0","strokeLinejoin":"round","strokeLinecap":"round","d":"M22.4 12a4 4 0 1 0 0 8a4 4 0 1 0 0 -8Z"}]]]])

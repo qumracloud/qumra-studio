@@ -1,0 +1,3 @@
+import { icon } from '../create.tsx'
+
+export default icon("ui-receipt", "إيصال", [["defs",{}],["path",{"fill":"currentColor","fillRule":"evenodd","stroke":"currentColor","strokeWidth":"0","strokeLinejoin":"round","strokeLinecap":"round","d":"M6.4 3.4h19.2a1.6 1.6 0 0 1 1.6 1.6v21.8l-5.2-2.8-5.2 2.8-5.2-2.8-5.2 2.8V5a1.6 1.6 0 0 1 1.6-1.6ZM11.7 8.6h9.4a1.5 1.5 0 0 1 1.5 1.5v0a1.5 1.5 0 0 1 -1.5 1.5h-9.4a1.5 1.5 0 0 1 -1.5 -1.5v0a1.5 1.5 0 0 1 1.5 -1.5ZM11.7 14.4h9.4a1.5 1.5 0 0 1 1.5 1.5v0a1.5 1.5 0 0 1 -1.5 1.5h-9.4a1.5 1.5 0 0 1 -1.5 -1.5v0a1.5 1.5 0 0 1 1.5 -1.5ZM11.7 20.2h4.6a1.5 1.5 0 0 1 1.5 1.5v0a1.5 1.5 0 0 1 -1.5 1.5h-4.6a1.5 1.5 0 0 1 -1.5 -1.5v0a1.5 1.5 0 0 1 1.5 -1.5Z"}]])

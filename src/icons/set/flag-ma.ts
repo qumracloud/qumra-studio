@@ -1,0 +1,3 @@
+import { icon } from '../create.tsx'
+
+export default icon("flag-ma", "علم المغرب", [["defs",{},[["clipPath",{"id":"flag-ma-frame"},[["rect",{"x":"2.0","y":"6.667","width":"28.0","height":"18.667","rx":"3.60"}]]]]],["g",{"className":"fl-wave"},[["g",{"clipPath":"url(#flag-ma-frame)"},[["svg",{"x":"2.0","y":"6.667","width":"28.0","height":"18.667","viewBox":"2.0 6.667 28.0 18.667","preserveAspectRatio":"none"},[["path",{"fill":"#C1272D","d":"M2.00 6.67L29.99 6.67L30.00 25.33L2.00 25.33Z"}],["path",{"fill":"none","stroke":"#006233","strokeWidth":"0.444","d":"M16.00 12.05L18.32 19.19L12.25 14.78L19.75 14.78L13.68 19.19Z"}]]]]]]]])

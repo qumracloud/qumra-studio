@@ -1,0 +1,3 @@
+import { icon } from '../create.tsx'
+
+export default icon("ui-card", "بطاقة", [["defs",{}],["g",{"transform":"matrix(0.96528 0 0 0.96528 0.5556 0.5556)"},[["path",{"fill":"currentColor","fillRule":"nonzero","stroke":"currentColor","strokeWidth":"0","strokeLinejoin":"round","strokeLinecap":"round","d":"M5.2 6.4h21.6a3.6 3.6 0 0 1 3.6 3.6v1.6H1.6V10a3.6 3.6 0 0 1 3.6-3.6Z"}],["path",{"fill":"currentColor","fillRule":"evenodd","stroke":"currentColor","strokeWidth":"0","strokeLinejoin":"round","strokeLinecap":"round","d":"M1.6 15h28.8v7a3.6 3.6 0 0 1-3.6 3.6H5.2A3.6 3.6 0 0 1 1.6 22ZM6 19a1.4 1.4 0 0 0 0 2.8h4.4a1.4 1.4 0 0 0 0-2.8Z"}]]]])

@@ -1,0 +1,3 @@
+import { icon } from '../create.tsx'
+
+export default icon("ui-palette", "ألوان", [["defs",{}],["path",{"fill":"currentColor","fillRule":"evenodd","stroke":"currentColor","strokeWidth":"0","strokeLinejoin":"round","strokeLinecap":"round","d":"M16 2.8C8.5 2.8 2.6 8.6 2.6 16S8.5 29.2 16 29.2c1.5 0 2.6-1.2 2.6-2.6 0-.7-.26-1.3-.7-1.76-.42-.47-.68-1.08-.68-1.74a2.6 2.6 0 0 1 2.6-2.6h3.06c3.2 0 5.72-2.6 5.72-5.8C28.6 8 22.9 2.8 16 2.8ZM8.9 14.6a2.2 2.2 0 1 0 0 4.4 2.2 2.2 0 0 0 0-4.4ZM11.6 8.2a2.2 2.2 0 1 0 0 4.4 2.2 2.2 0 0 0 0-4.4ZM19.4 7.6a2.2 2.2 0 1 0 0 4.4 2.2 2.2 0 0 0 0-4.4ZM24.4 13.2a2.2 2.2 0 1 0 0 4.4 2.2 2.2 0 0 0 0-4.4Z"}]])

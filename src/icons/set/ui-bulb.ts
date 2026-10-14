@@ -1,0 +1,3 @@
+import { icon } from '../create.tsx'
+
+export default icon("ui-bulb", "فكرة", [["defs",{}],["path",{"fill":"var(--qi-accent,#E8A94F)","fillRule":"nonzero","stroke":"var(--qi-accent,#E8A94F)","strokeWidth":"0","strokeLinejoin":"round","strokeLinecap":"round","d":"M16 2.6a10.2 10.2 0 0 1 6.2 18.3 3.4 3.4 0 0 0-1.3 2.15l-.1.75H11.2l-.1-.75A3.4 3.4 0 0 0 9.8 20.9 10.2 10.2 0 0 1 16 2.6Z"}],["path",{"fill":"currentColor","fillRule":"nonzero","stroke":"currentColor","strokeWidth":"0","strokeLinejoin":"round","strokeLinecap":"round","d":"M13.2 25.2h5.6a1.6 1.6 0 0 1 1.6 1.6v0a1.6 1.6 0 0 1 -1.6 1.6h-5.6a1.6 1.6 0 0 1 -1.6 -1.6v0a1.6 1.6 0 0 1 1.6 -1.6Z"}]])

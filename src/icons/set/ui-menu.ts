@@ -1,0 +1,3 @@
+import { icon } from '../create.tsx'
+
+export default icon("ui-menu", "القائمة", [["defs",{}],["path",{"fill":"var(--qi-accent,#E8A94F)","fillRule":"nonzero","stroke":"var(--qi-accent,#E8A94F)","strokeWidth":"0","strokeLinejoin":"round","strokeLinecap":"round","d":"M6.7 7.6h18.6a2.1 2.1 0 0 1 2.1 2.1v0a2.1 2.1 0 0 1 -2.1 2.1h-18.6a2.1 2.1 0 0 1 -2.1 -2.1v0a2.1 2.1 0 0 1 2.1 -2.1Z"}],["path",{"fill":"currentColor","fillRule":"nonzero","stroke":"currentColor","strokeWidth":"0","strokeLinejoin":"round","strokeLinecap":"round","d":"M6.7 13.9h18.6a2.1 2.1 0 0 1 2.1 2.1v0a2.1 2.1 0 0 1 -2.1 2.1h-18.6a2.1 2.1 0 0 1 -2.1 -2.1v0a2.1 2.1 0 0 1 2.1 -2.1ZM6.7 20.2h18.6a2.1 2.1 0 0 1 2.1 2.1v0a2.1 2.1 0 0 1 -2.1 2.1h-18.6a2.1 2.1 0 0 1 -2.1 -2.1v0a2.1 2.1 0 0 1 2.1 -2.1Z"}]])

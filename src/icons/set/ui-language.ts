@@ -1,0 +1,3 @@
+import { icon } from '../create.tsx'
+
+export default icon("ui-language", "اللغة", [["defs",{}],["g",{"transform":"matrix(0.98582 0 0 0.98582 0.3255 0.227)"},[["g",{"fill":"none","stroke":"var(--qi-accent,#E8A94F)","strokeWidth":"3.2","strokeLinecap":"round","strokeLinejoin":"round"},[["path",{"d":"M3.4 7.6h13.2"}],["path",{"d":"M10 3.8v3.8"}],["path",{"d":"M13.8 7.6c0 5.8-4 10.4-9.4 11.8"}],["path",{"d":"M6.4 12.6c1.5 3 3.9 5.2 6.9 6.4"}]]],["g",{"fill":"none","stroke":"currentColor","strokeWidth":"3.2","strokeLinecap":"round","strokeLinejoin":"round"},[["path",{"d":"M16.8 28.2 22.6 14.4l5.8 13.8"}],["path",{"d":"M18.8 24.2h7.6"}]]]]]])

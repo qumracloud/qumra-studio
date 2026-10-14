@@ -1,0 +1,3 @@
+import { icon } from '../create.tsx'
+
+export default icon("ui-image-plus", "إضافة صورة", [["defs",{}],["g",{"transform":"matrix(0.91879 0 0 0.91879 0.4462 2.2444)"},[["path",{"fill":"currentColor","fillRule":"evenodd","stroke":"currentColor","strokeWidth":"0","strokeLinejoin":"round","strokeLinecap":"round","d":"M5.2 8.2h12.8a3.4 3.4 0 0 1 3.4 3.4v12.4a3.4 3.4 0 0 1 -3.4 3.4h-12.8a3.4 3.4 0 0 1 -3.4 -3.4v-12.4a3.4 3.4 0 0 1 3.4 -3.4ZM7.8 12.1a2.5 2.5 0 1 0 0 5.0a2.5 2.5 0 1 0 0 -5.0ZM4.8 25.2h13.8l-5.3-7.1-3.2 4-2-2.2Z"}],["g",{"fill":"none","stroke":"var(--qi-accent,#E8A94F)","strokeWidth":"3.8","strokeLinecap":"round","strokeLinejoin":"round"},[["path",{"d":"M26 4.6v8"}],["path",{"d":"M22 8.6h8"}]]]]]])

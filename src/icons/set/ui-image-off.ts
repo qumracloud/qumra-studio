@@ -1,0 +1,3 @@
+import { icon } from '../create.tsx'
+
+export default icon("ui-image-off", "بلا صورة", [["defs",{}],["path",{"fill":"currentColor","fillRule":"nonzero","stroke":"currentColor","strokeWidth":"0","strokeLinejoin":"round","strokeLinecap":"round","d":"M6.2 5.4h19.6a3.6 3.6 0 0 1 3.6 3.6v14a3.6 3.6 0 0 1 -3.6 3.6h-19.6a3.6 3.6 0 0 1 -3.6 -3.6v-14a3.6 3.6 0 0 1 3.6 -3.6Z"}],["path",{"fill":"var(--qi-accent,#E8A94F)","fillRule":"nonzero","stroke":"var(--qi-accent,#E8A94F)","strokeWidth":"0","strokeLinejoin":"round","strokeLinecap":"round","d":"M12.7 11.2a1.8 1.8 0 0 0-2.55 2.55L13.4 17l-3.25 3.25a1.8 1.8 0 0 0 2.55 2.55L16 19.55l3.25 3.25a1.8 1.8 0 0 0 2.55-2.55L18.55 17l3.25-3.25a1.8 1.8 0 0 0-2.55-2.55L16 14.45Z"}]])

@@ -1,0 +1,3 @@
+import { icon } from '../create.tsx'
+
+export default icon("ui-beaker", "حجم", [["defs",{}],["path",{"fill":"currentColor","fillRule":"evenodd","stroke":"currentColor","strokeWidth":"0","strokeLinejoin":"round","strokeLinecap":"round","d":"M9.4 2.8h13.2a2 2 0 0 1 0 4h-.8v6.7l6.5 11.3a3.4 3.4 0 0 1-2.95 5.1H6.65a3.4 3.4 0 0 1-2.95-5.1l6.5-11.3V6.8h-.8a2 2 0 0 1 0-4ZM13.9 9.4h4.2a1.1 1.1 0 0 1 1.1 1.1v0a1.1 1.1 0 0 1 -1.1 1.1h-4.2a1.1 1.1 0 0 1 -1.1 -1.1v0a1.1 1.1 0 0 1 1.1 -1.1ZM11.9 15.8h8.2a1.1 1.1 0 0 1 1.1 1.1v0a1.1 1.1 0 0 1 -1.1 1.1h-8.2a1.1 1.1 0 0 1 -1.1 -1.1v0a1.1 1.1 0 0 1 1.1 -1.1Z"}]])

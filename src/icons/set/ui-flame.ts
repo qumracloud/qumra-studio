@@ -1,0 +1,3 @@
+import { icon } from '../create.tsx'
+
+export default icon("ui-flame", "ساخن", [["defs",{}],["g",{"transform":"matrix(0.98582 0 0 0.98582 0.227 0.3255)"},[["path",{"fill":"currentColor","fillRule":"nonzero","stroke":"currentColor","strokeWidth":"0","strokeLinejoin":"round","strokeLinecap":"round","d":"M16.6 1.8c.9 4.4 3.3 6.3 5.6 8.6 2.4 2.4 4.2 5.3 4.2 9.2A10.4 10.4 0 0 1 5.6 19.6c0-2.6.9-4.4 2.2-6.2.5 1.5 1.6 2.6 3.1 2.8-1.1-4.6.9-10.6 5.7-14.4Z"}],["path",{"fill":"var(--qi-accent,#E8A94F)","fillRule":"nonzero","stroke":"var(--qi-accent,#E8A94F)","strokeWidth":"0","strokeLinejoin":"round","strokeLinecap":"round","d":"M16 16.6c2.5 1.6 4 3.3 4 5.4a4 4 0 0 1-8 0c0-1.4.85-2.7 2.1-3.8.3.9 1 1.5 1.9 1.8Z"}]]]])

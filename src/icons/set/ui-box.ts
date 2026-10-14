@@ -1,0 +1,3 @@
+import { icon } from '../create.tsx'
+
+export default icon("ui-box", "تجهيز", [["defs",{}],["g",{"transform":"matrix(0.97887 0 0 0.97887 0.338 0.1423)"},[["path",{"fill":"currentColor","fillRule":"nonzero","stroke":"currentColor","strokeWidth":"0","strokeLinejoin":"round","strokeLinecap":"round","d":"M4 4.4h24a2.2 2.2 0 0 1 2.2 2.2v1.4a1.4 1.4 0 0 1-1.4 1.4H3.2a1.4 1.4 0 0 1-1.4-1.4V6.6A2.2 2.2 0 0 1 4 4.4Z"}],["path",{"fill":"currentColor","fillRule":"evenodd","stroke":"currentColor","strokeWidth":"0","strokeLinejoin":"round","strokeLinecap":"round","d":"M5.2 11.2h21.6a2.6 2.6 0 0 1 2.6 2.6v10.6a3.6 3.6 0 0 1-3.6 3.6H6.2a3.6 3.6 0 0 1-3.6-3.6V13.8a2.6 2.6 0 0 1 2.6-2.6ZM13.4 14.8a1.5 1.5 0 0 0 0 3h5.2a1.5 1.5 0 0 0 0-3Z"}]]]])

@@ -1,0 +1,3 @@
+import { icon } from '../create.tsx'
+
+export default icon("flag-bh", "علم البحرين", [["defs",{},[["clipPath",{"id":"flag-bh-frame"},[["rect",{"x":"2.0","y":"6.667","width":"28.0","height":"18.667","rx":"3.60"}]]]]],["g",{"className":"fl-wave"},[["g",{"clipPath":"url(#flag-bh-frame)"},[["svg",{"x":"2.0","y":"6.667","width":"28.0","height":"18.667","viewBox":"2.0 7.600 28.0 16.800","preserveAspectRatio":"none"},[["path",{"fill":"#FFFFFF","d":"M2.00 7.60L29.99 7.60L30.00 24.40L2.00 24.40Z"}],["path",{"fill":"#DA291C","d":"M9.00 7.60L30.00 7.60L30.00 24.40L9.00 24.40L13.20 22.72L9.00 21.04L13.20 19.36L9.00 17.68L13.20 16.00L9.00 14.32L13.20 12.64L9.00 10.96L13.20 9.28Z"}]]]]]]]])

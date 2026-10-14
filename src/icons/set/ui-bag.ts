@@ -1,0 +1,3 @@
+import { icon } from '../create.tsx'
+
+export default icon("ui-bag", "شراء", [["defs",{}],["path",{"fill":"currentColor","fillRule":"nonzero","stroke":"currentColor","strokeWidth":"0","strokeLinejoin":"round","strokeLinecap":"round","d":"M16 2.6a6.2 6.2 0 0 0-6.2 6.2v1.2h3.9V8.8a2.3 2.3 0 0 1 4.6 0v1.2h3.9V8.8A6.2 6.2 0 0 0 16 2.6Z"}],["path",{"fill":"currentColor","fillRule":"nonzero","stroke":"currentColor","strokeWidth":"0","strokeLinejoin":"round","strokeLinecap":"round","d":"M6.6 11.4h18.8a2.6 2.6 0 0 1 2.59 2.85l-1.3 12.4a3.4 3.4 0 0 1-3.38 3.05H8.69a3.4 3.4 0 0 1-3.38-3.05L4.01 14.25A2.6 2.6 0 0 1 6.6 11.4Z"}]])
