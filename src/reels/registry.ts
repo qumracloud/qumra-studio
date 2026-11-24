@@ -1,4 +1,5 @@
 import type { ComponentType } from 'react'
+import { CART_REEL } from './cart.tsx'
 import { PIXEL_REEL } from './pixel.tsx'
 
 /** مشاهد الريلز المتصمّمة — `scene({ kind: 'custom', name })` بيدوّر هنا */
@@ -15,4 +16,4 @@ export interface ReelProps {
   since: number[]
 }
 
-export const REELS: Record<string, ComponentType<ReelProps>> = { ...PIXEL_REEL }
+export const REELS: Record<string, ComponentType<ReelProps>> = { ...PIXEL_REEL, ...CART_REEL }

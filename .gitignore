@@ -10,7 +10,7 @@ dist
 data/
 
 # بيتولّد من جديد بأمر (التصدير، اللقط) — الصوت لأ: اتدفع فيه رصيد
-out
+# out — الفيديوهات المصدّرة بقت في الريبو
 public/shots
 public/thumbs
 *.tsbuildinfo

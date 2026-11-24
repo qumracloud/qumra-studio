@@ -1,0 +1,41 @@
+العنوان:
+إنشاء متجر جديد وتغيير الدومين الفرعي | كورس قمرة 1.4
+
+────────────
+
+الوصف:
+إزاي تنشئ متجر إلكتروني جديد على قمرة في ثواني، وتتنقل بين متاجرك، وتغيّر الدومين الفرعي لاسم براندك.
+
+في الحلقة دي:
+• صفحة المتاجر والبحث فيها وفتح لوحة أي متجر
+• التنقل بين متاجرك من جوّه اللوحة
+• إنشاء متجر جديد وأسئلة تجهيزه
+• تغيير اسم المتجر من «هوية المتجر»
+• تغيير الدومين الفرعي من «نطاق المتجر» وربط دومين خاص
+
+الفصول:
+0:00 صفحة متاجرك
+0:16 التنقل بين المتاجر
+0:28 إنشاء متجر جديد
+0:50 اسم المتجر والدومين
+1:10 تغيير نطاق المتجر
+
+كورس قمرة — الوحدة 1: البداية: الحساب والمتجر
+◀ الحلقة اللي فاتت: 1.3 إعدادات الحساب والأمان
+▶ الحلقة الجاية: 2.1 إضافة أول منتج
+
+روابط:
+• افتح متجرك على قمرة: https://qumra.cloud/?utm_source=youtube&utm_medium=video&utm_campaign=qumra-course&utm_content=ep-1-4
+• الخطط والأسعار: https://qumra.cloud/pricing?utm_source=youtube&utm_medium=video&utm_campaign=qumra-course&utm_content=ep-1-4
+• مركز المساعدة: https://qumra.cloud/help-center?utm_source=youtube&utm_medium=video&utm_campaign=qumra-course&utm_content=ep-1-4
+• اقرأ كمان: خطوات بناء متجر إلكتروني ناجح في 5 خطوات
+  https://qumra.cloud/blog/%D8%AE%D8%B7%D9%88%D8%A7%D8%AA-%D8%A8%D9%86%D8%A7%D8%A1-%D9%85%D8%AA%D8%AC%D8%B1-%D8%A7%D9%95%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A-%D9%86%D8%A7%D8%AC%D8%AD-%D9%81%D9%8A-5-%D8%AE%D8%B7%D9%88%D8%A7%D8%AA?utm_source=youtube&utm_medium=video&utm_campaign=qumra-course&utm_content=ep-1-4
+• اقرأ كمان: أفضل الطرق لإنشاء متجر إلكتروني عربي متكامل
+  https://qumra.cloud/blog/%D8%A7%D9%94%D9%81%D8%B6%D9%84-%D8%A7%D9%84%D8%B7%D8%B1%D9%82-%D9%84%D8%A7%D9%95%D9%86%D8%B4%D8%A7%D8%A1-%D9%85%D8%AA%D8%AC%D8%B1-%D8%A7%D9%95%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A-%D8%B9%D8%B1%D8%A8%D9%8A-%D9%85%D8%AA%D9%83%D8%A7%D9%85%D9%84?utm_source=youtube&utm_medium=video&utm_campaign=qumra-course&utm_content=ep-1-4
+
+#قمرة #متجر_إلكتروني #كورس_قمرة
+
+────────────
+
+التاجز:
+إنشاء متجر جديد, دومين المتجر, تغيير الدومين الفرعي, ربط دومين, أكتر من متجر, هوية المتجر, subdomain, custom domain, qumra, قمرة, كورس قمرة, متجر إلكتروني, ecommerce egypt

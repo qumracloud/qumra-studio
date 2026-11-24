@@ -49,12 +49,13 @@ import { dashboardTour } from './dashboard-tour.ts'
 import { login } from './login.ts'
 import { menusApp } from './menus-app.ts'
 import { pixelReel } from './pixel-reel.ts'
+import { cartReel } from './cart-reel.ts'
 import { whatQumraDoes } from './what-qumra-does.ts'
 
 /**
  * كل الدروس. اللي يتضاف هنا بيظهر في صفحة المراجعة، وبيتلقط ويتصدّر
  * باسمه:  pnpm capture <id>  ·  pnpm render <id>
  */
-export const LESSONS: Lesson[] = [login, dashboardTour, addProduct, addProductMobile, appTour, addProductApp, menusApp, whatQumraDoes, pixelReel, course11, course12, course13, course14,
+export const LESSONS: Lesson[] = [login, dashboardTour, addProduct, addProductMobile, appTour, addProductApp, menusApp, whatQumraDoes, pixelReel, cartReel, course11, course12, course13, course14,
   course21, course22, course23, course24, course25, course26, course27, course31, course32, course33, course34, course35, course41, course42, course43, course44, course45, course46, course47, course51, course52, course61, course62, course63, course64, course65, course66, course71, course72, course73, course74, course75, course81, course82, course83, course84, course85, course86,
 ]
